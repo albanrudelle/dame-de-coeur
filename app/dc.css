@@ -456,3 +456,10 @@ html{-webkit-text-size-adjust:100%}
 .dc .brand-logo{display:flex;align-items:center}
 .dc .brand-logo img{display:block;height:54px;width:auto;max-width:100%}
 @media(max-width:680px){.dc .brand-logo img{height:42px}}
+
+/* Champ date : ne doit jamais dépasser son cadre (iPhone/Safari lui laisse sinon sa largeur naturelle) */
+.dc input[type="date"]{min-width:0;max-width:100%}
+.dc .field-row>*{min-width:0}
+@supports (-webkit-touch-callout:none){
+.dc input[type="date"]{-webkit-appearance:none;appearance:none;display:block;width:100%;text-align:left}
+}
